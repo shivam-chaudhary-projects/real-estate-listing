@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Real Estate Listings</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>🏠 Real Estate Explorer</h1>
+  <p>Find your perfect property</p>
+</header>
+
+<section class="filters">
+  <input type="text" id="searchInput" placeholder="Search property..." />
+
+  <select id="locationFilter">
+    <option value="">All Locations</option>
+    <option value="Mumbai">Mumbai</option>
+    <option value="Delhi">Delhi</option>
+    <option value="Bangalore">Bangalore</option>
+  </select>
+
+  <select id="priceFilter">
+    <option value="">All Prices</option>
+    <option value="5000000">Below ₹50L</option>
+    <option value="10000000">Below ₹1Cr</option>
+    <option value="20000000">Below ₹2Cr</option>
+  </select>
+
+  <select id="sortFilter">
+    <option value="">Sort By</option>
+    <option value="low">Price: Low → High</option>
+    <option value="high">Price: High → Low</option>
+  </select>
+</section>
+
+
+<section class="property-container" id="propertyContainer">
+  <!-- Property Cards injected by JS -->
+</section>
+
+<script src="script.js"></script>
+<div class="modal" id="propertyModal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <img id="modalImage" />
+    <h2 id="modalTitle"></h2>
+    <p id="modalLocation"></p>
+    <p id="modalPrice"></p>
+    <p id="modalDetails"></p>
+  </div>
+</div>
+
+</body>
+</html>
